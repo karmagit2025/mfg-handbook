@@ -1,0 +1,164 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --ink: #111111;
+    --canvas: #F4EFE6;
+    --paper: #FFFDF5;
+    --pop-yellow: #FFE600;
+    --pop-blue: #2B59FF;
+    --pop-orange: #FF5E3A;
+    --pop-green: #00E676;
+    --pop-pink: #FF3B8D;
+    --pop-purple: #9B51E0;
+  }
+
+  * {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", sans-serif;
+    background-color: var(--canvas);
+    color: var(--ink);
+  }
+}
+
+.bg-dot-grid {
+  background-color: #F4EFE6;
+  background-image: radial-gradient(rgba(17, 17, 17, 0.14) 1.25px, transparent 1.25px);
+  background-size: 18px 18px;
+}
+
+.neo-card {
+  border: 2.5px solid #111111;
+  box-shadow: 4px 4px 0px #111111;
+}
+
+.neo-card-sm {
+  border: 2px solid #111111;
+  box-shadow: 2.5px 2.5px 0px #111111;
+}
+
+.neo-card-lg {
+  border: 3px solid #111111;
+  box-shadow: 6px 6px 0px #111111;
+}
+
+.neo-press {
+  transition: transform 0.08s ease, box-shadow 0.08s ease;
+}
+
+.neo-press:active {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0px #111111 !important;
+}
+
+.neo-badge {
+  border: 2px solid #111111;
+  box-shadow: 2px 2px 0px #111111;
+}
+
+/* Readable Policy Markdown Typography */
+.handbook-prose h2 {
+  font-size: 1.125rem;
+  font-weight: 900;
+  margin-top: 1.4rem;
+  margin-bottom: 0.65rem;
+  padding: 0.25rem 0.6rem;
+  background: #FFE600;
+  border: 2px solid #111111;
+  box-shadow: 2.5px 2.5px 0px #111111;
+  display: inline-block;
+  border-radius: 6px;
+}
+
+.handbook-prose h3 {
+  font-size: 1rem;
+  font-weight: 800;
+  margin-top: 1rem;
+  margin-bottom: 0.4rem;
+}
+
+.handbook-prose p {
+  font-size: 0.95rem;
+  line-height: 1.75;
+  margin-bottom: 0.75rem;
+  color: #1F1F1F;
+}
+
+.handbook-prose ul,
+.handbook-prose ol {
+  margin-bottom: 0.9rem;
+  padding-left: 1.25rem;
+}
+
+.handbook-prose ul {
+  list-style-type: disc;
+}
+
+.handbook-prose ol {
+  list-style-type: decimal;
+}
+
+.handbook-prose li {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  margin-bottom: 0.35rem;
+}
+
+.handbook-prose strong {
+  font-weight: 800;
+  color: #111111;
+}
+
+.handbook-prose blockquote {
+  background: #E8F5FF;
+  border: 2px solid #111111;
+  border-left-width: 6px;
+  border-radius: 10px;
+  padding: 0.75rem 0.9rem;
+  margin: 1rem 0;
+  font-size: 0.9rem;
+}
+
+.handbook-prose code {
+  background: #111111;
+  color: #FFE600;
+  padding: 0.1rem 0.4rem;
+  border-radius: 5px;
+  font-size: 0.85em;
+  font-weight: 700;
+}
+
+.handbook-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+  font-size: 0.86rem;
+  border: 2px solid #111111;
+  background: #FFFFFF;
+}
+
+.handbook-prose th {
+  background: #111111;
+  color: #FFE600;
+  font-weight: 800;
+  text-align: left;
+  padding: 0.5rem 0.6rem;
+  border: 1.5px solid #111111;
+}
+
+.handbook-prose td {
+  padding: 0.5rem 0.6rem;
+  border: 1.5px solid #111111;
+  vertical-align: top;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
